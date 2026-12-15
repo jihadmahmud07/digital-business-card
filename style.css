@@ -88,3 +88,50 @@ footer {
   color: #8996a5;
   font-size: 12px;
 }
+
+/* ===== QR CODE SECTION ===== */
+
+.qr-section {
+  margin-top: 30px;
+  padding: 22px 15px;
+  background: #f1f6fa;
+  border-radius: 16px;
+}
+
+.qr-section h2 {
+  color: #123b60;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.qr-section p {
+  color: #536477;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+#qrcode {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: white;
+  padding: 15px;
+  width: fit-content;
+  margin: 15px auto;
+  border-radius: 10px;
+  border: 1px solid #dce5ed;
+}
+
+#qrcode img,
+#qrcode canvas {
+  display: block;
+  max-width: 100%;
+}
+
+.qr-section .qr-caption {
+  font-weight: bold;
+  color: #123b60;
+  letter-spacing: 2px;
+  margin-top: 15px;
+  margin-bottom: 0;
+}
